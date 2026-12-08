@@ -1,0 +1,62 @@
+baseURL = 'https://FIXAED.github.io/top404/'
+locale = 'ru-ru'
+title = 'Top 404'
+
+baseurl = "/"
+languageCode = "ru-ru"
+theme = "terminal"
+pagination.pagerSize = 5
+defaultContentLanguage = "ru"
+
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[markup.highlight]
+  noClasses = false
+
+[params]
+  contentTypeName = "posts"
+  showMenuItems = 2
+  showLanguageSelector = false
+  fullWidthTheme = false
+  centerTheme = true
+  autoCover = true
+  showLastUpdated = false
+
+  dateFormat = "02.01.2006"
+
+
+[languages]
+  [languages.ru]
+    languageName = "Русский"
+    title = "Топ 404"
+
+    [languages.ru.params]
+      subtitle = "Рейтинг цифр по версии меня"
+      copyright = "©2026 Топ 404"
+      missingContentMessage = "Страница не найдена..."
+      missingBackButtonLabel = "Вернуться на главную страницу"
+      
+
+      [languages.ru.params.logo]
+        logoText = "Топ 404"
+        logoHomeLink = "/top404"
+
+
+      [languages.ru.menu]
+
+	[[languages.ru.menu.main]]
+          identifier = "about"
+          name = "Об авторе"
+          url = "/about"
+	  weight = 10
+
+	[[languages.ru.menu.main]]
+	  identifier = "contact"
+	  name = "Контакты"
+	  url = "/contact"
+	  weight = 20
+
