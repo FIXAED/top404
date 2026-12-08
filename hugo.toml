@@ -2,7 +2,6 @@ baseURL = 'https://fixaed.github.io/top404/'
 locale = 'ru-ru'
 title = 'Top 404'
 
-baseurl = "/"
 languageCode = "ru-ru"
 theme = "terminal"
 pagination.pagerSize = 5
